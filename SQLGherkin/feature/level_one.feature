@@ -24,8 +24,8 @@ Feature: Social Level 1 Media Management
 
   Scenario: Get posts with a specific title
     Given the database has posts
-    When I retrieve posts with title "First Post"
-    Then I should get posts that have the title "First Post"
+    When I retrieve posts with title "Ethics in AI"
+    Then I should get posts that have the title "Ethics in AI"
     And each post should include its content
 
   Scenario: Get all tags sorted by name ascending
