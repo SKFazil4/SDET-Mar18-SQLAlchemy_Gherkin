@@ -1,4 +1,4 @@
-Feature: Level_three
+Feature: Social Level 3 Media Management
 
   Scenario: Get a user's profile bio
     Given a user "Alice" exists in the system
@@ -15,15 +15,15 @@ Feature: Level_three
 
 
   Scenario: Get all tags of a specific post
-    Given a post "Intro to AI" exists in the system
+    Given a post "Ethics in AI" exists in the system
     And the post has tags
-    When I retrieve all tags for the post "Intro to AI"
+    When I retrieve all tags for the post "Ethics in AI"
     Then I should get a list of tags associated with the post
 
 
   Scenario: Get all posts with a specific tag
-    Given a tag "Python" exists in the system
+    Given a tag "Programming" exists in the system
     And the tag is associated with posts
-    When I retrieve all posts with the tag "Python"
+    When I retrieve all posts with the tag "Programming"
     Then I should get a list of posts
-    And each post should be associated with the tag "Python"
+    And each post should be associated with the tag "Programming"

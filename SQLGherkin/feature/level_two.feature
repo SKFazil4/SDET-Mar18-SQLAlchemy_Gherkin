@@ -1,4 +1,4 @@
-Feature: Level_2 Social media
+Feature: Social Level 2 Media Management
 
   Scenario: Get users whose username starts with "j"
     Given the database has user records
